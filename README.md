@@ -9,20 +9,26 @@
   , I'm Pragati Tripathi
 </h1>
 
-<h3 align="center">Data Science | Machine Learning | Artificial Intelligence</h3>
+<h3 align="center">I'm a passionate Data Sciences Practitioner from India</h3>
+
+<p align="center">
+  <em>"Turning data into insights, and insights into impact."</em>
+</p>
+
+---
 
 ## 🙋‍♀️ About Me
 
-- 🔭 I’m currently working on Data Sciences & Machine Learning
-- 🌱 I’m deep diving in Artificial Intelligence, Predictive Analytics and Machine Learning
-- 👯 I would like to contribute in OpenSource Projects
-- 👨‍💻 All of my work are available at my [Github](https://github.com/PragatiTripathi000)
-- 📊 I enjoy working with data, building predictive models, performing exploratory data analysis and discovering meaningful insights.
-- 💡 Interested in Data Analytics, Statistical Analysis, Feature Engineering and Data Visualization.
-- 📫 How to reach me : [pragati2k6@gmail.com](mailto:pragati2k6@gmail.com)
-- ⚡ Fun fact : I'll use dirty tricks for two reasons. One is, if it's really going to give me a performance improvement. Or sometimes just for pure pleasure. In any case, I document it ; I don't just put it in there.
+- 🔭 I’m currently working on Data Science, Data Analytics & Machine Learning.
+- 🌱 Deep diving into Artificial Intelligence, Predictive Analytics and Statistical Learning.
+- 👯 I would love to collaborate on Open Source and Data Science initiatives.
+- 👨‍💻 All of my work is available on my <a href="https://github.com/PragatiTripathi000">GitHub</a>.
+- 📊 Interested in exploring datasets, discovering patterns, building predictive models and extracting meaningful insights.
+- 🧠 Exploring model development, feature engineering, data preprocessing and evaluation techniques.
+- 📈 Passionate about transforming raw data into actionable insights through analytics and visualization.
+- 📫 Reach me at: <a href="mailto:pragati2k6@gmail.com">pragati2k6@gmail.com</a>
 
-## 🚀 Languages and Tools:
+## 🚀 Languages and Tools
 
 <p align="left">
   <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" height="55" alt="Python"/>
@@ -38,22 +44,25 @@
   <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/googlecolab/googlecolab-original.svg" height="55" alt="Google Colab"/>
   <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/git/git-original.svg" height="55" alt="Git"/>
   <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/github/github-original.svg" height="55" alt="GitHub"/>
+  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/vscode/vscode-original.svg" height="55" alt="VS Code"/>
+  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/excel/excel-original.svg" height="55" alt="Excel"/>
 </p>
 
-## 📊 Areas of Interest
+## 🧠 Areas of Interest
 
 - Data Science & Data Analytics
 - Exploratory Data Analysis (EDA)
 - Machine Learning & Predictive Modeling
 - Artificial Intelligence
+- Statistical Analysis
 - Data Cleaning & Preprocessing
 - Feature Engineering
-- Statistical Analysis
+- Model Evaluation & Optimization
 - Data Visualization & Storytelling
 - Business Intelligence
 - Predictive Analytics
 
-## 📊 My Github Stats
+## 📊 GitHub Stats
 
 <p align="center">
   <a href="https://github.com/PragatiTripathi000">
@@ -64,10 +73,12 @@
   </a>
 </p>
 
-Note: Top languages is only a metric of the languages my public code consists of and doesn't reflect experience or skill level.
-
 <p align="center">
   <img src="https://github-readme-streak-stats.herokuapp.com/?user=PragatiTripathi000&theme=react&hide_border=true"/>
+</p>
+
+<p align="center">
+  <em>Top languages reflect the languages in my public repositories, not necessarily my skill level.</em>
 </p>
 
 ## 🏆 GitHub Trophies
@@ -76,7 +87,7 @@ Note: Top languages is only a metric of the languages my public code consists of
   <img src="https://github-profile-trophy.vercel.app/?username=PragatiTripathi000&theme=algolia&no-frame=true&no-bg=true&margin-w=4"/>
 </p>
 
-## Connect with me:
+## 🤝 Connect with Me
 
 <p align="left">
   <a href="https://www.linkedin.com/in/pragati-tripathi-/" target="_blank">
@@ -90,21 +101,17 @@ Note: Top languages is only a metric of the languages my public code consists of
   </a>
 </p>
 
-## ❤ Views and Followers
+## 💡 A Little Data Science Inspiration
 
-<p align="left">
+<p align="center">
+  <em>"Without data, you're just another person with an opinion."</em>
+  <br/>
+  — W. Edwards Deming
+</p>
+
+<p align="center">
   <img src="https://komarev.com/ghpvc/?username=PragatiTripathi000&label=Profile%20Views&color=blueviolet&style=flat" alt="Profile Views"/>
   <a href="https://github.com/PragatiTripathi000?tab=followers">
     <img src="https://img.shields.io/github/followers/PragatiTripathi000?label=Followers&style=social" alt="GitHub Followers"/>
-  </a>
-</p>
-
-## 💰 No act of support, no matter how small, is ever wasted.
-
-## ☕ Buy Me a Coffee
-
-<p align="center">
-  <a href="https://www.buymeacoffee.com/YOUR_USERNAME" target="_blank">
-    <img src="https://cdn.buymeacoffee.com/buttons/v2/default-yellow.png" height="50" alt="Buy Me a Coffee"/>
   </a>
 </p>
